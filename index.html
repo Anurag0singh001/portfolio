@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>[YOUR NAME] | Digital Professional Portfolio</title>
+<meta name="claude:search" content="A one-page personal portfolio with a warm orange gradient hero on black. Visitors browse selected projects, experience, skills and contact details. All content is placeholder text ready to replace.">
+<meta name="description" content="Portfolio of [YOUR NAME]: business strategy, product thinking, digital experiences and technology.">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#080808;--panel:#141414;--text:#fff;--mute:#a8a29e;--or:#ff6a1f;--red:#d9261c;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--bg);color:var(--text);font:400 16px/1.65 'Plus Jakarta Sans',system-ui,sans-serif}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid #ffb38a;outline-offset:3px}
+.wrap{max-width:1200px;margin:auto;padding:0 clamp(20px,4vw,48px)}
+h1,h2,h3{line-height:1.08;letter-spacing:-.03em;font-weight:800}
+h2{font-size:clamp(2rem,5vw,3.6rem)}
+section.wrap{padding-top:110px}
+.mute{color:var(--mute)}
+.hero{position:relative;overflow:hidden;min-height:max(620px,70vh);border-radius:0 0 48px 48px;background:linear-gradient(120deg,#c65a1c,#ff6a1f,#d9261c,#4a0b08);background-size:220% 220%;animation:drift 14s ease-in-out infinite alternate;display:flex;flex-direction:column}
+@keyframes drift{to{background-position:100% 100%}}
+.figure{position:absolute;right:12%;bottom:0;height:88%;max-width:75%;object-fit:contain;object-position:bottom}
+nav,.foot{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+nav{padding-top:24px;position:relative;z-index:2}
+.links{display:flex;gap:28px;font-size:14px}
+.links a:hover{opacity:.65}
+.copy{position:relative;z-index:1;flex:1;display:flex;flex-direction:column;justify-content:center;padding-top:40px;padding-bottom:40px;text-shadow:0 2px 24px #0006}
+.copy>*{animation:rise .8s both}
+.copy>:nth-child(2){animation-delay:.1s}.copy>:nth-child(3){animation-delay:.2s}.copy>:nth-child(4){animation-delay:.3s}.copy>:nth-child(5){animation-delay:.4s}
+@keyframes rise{from{opacity:0;transform:translateY(30px)}}
+h1{font-size:clamp(2.8rem,9vw,7rem);margin:4px 0 14px}
+.copy p{max-width:420px}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.btn{display:inline-flex;gap:12px;align-items:center;border:1px solid #fff8;border-radius:99px;padding:11px 22px;font:600 14px inherit;font-family:inherit;color:#fff;background:none;cursor:pointer;transition:transform .25s,background .25s,color .25s}
+.btn:hover{transform:translateY(-3px);background:#fff;color:#111}
+.solid{background:#fff;color:#111;border-color:#fff;text-shadow:none}
+.solid:hover{background:var(--or)}
+.cats{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:16px;padding-bottom:28px;font-size:14px}
+.cats b{display:block;border-top:1px solid #fff5;padding-top:12px}
+.strip{background:var(--panel);border-radius:0 0 40px 40px;padding:36px 0}
+.strip .wrap{display:flex;flex-wrap:wrap;gap:18px 36px;font-weight:600;align-items:center}
+.strip h2{font-size:12px;letter-spacing:0;max-width:170px;line-height:1.5}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:end}
+.accent{color:var(--or);font-weight:600;margin-bottom:10px}
+.lead{font-size:1.25rem;font-weight:600;margin-bottom:24px}
+.projects{display:grid;grid-template-columns:repeat(12,1fr);gap:24px;margin-top:44px}
+.card{grid-column:span 5;background:var(--panel);border-radius:28px;overflow:hidden;display:flex;flex-direction:column}
+.card:nth-child(4n+1),.card:nth-child(4n){grid-column:span 7}
+.thumb{height:300px;overflow:hidden}
+.art{height:100%;display:grid;place-items:center;transition:transform .7s}
+.card:hover .art{transform:scale(1.07)}
+.screen{width:70%;aspect-ratio:16/10;border-radius:12px;background:#0e0e0e;box-shadow:0 30px 60px #0008;padding:18px;transform:rotate(-4deg)}
+.screen i{display:block;height:9px;border-radius:9px;background:#fff3;margin-bottom:10px}
+.screen i:first-child{width:55%;height:22px;background:#fff}
+.screen i:nth-child(2){width:80%}.screen i:nth-child(3){height:45%;margin:16px 0 0}
+.phone .screen{width:150px;aspect-ratio:9/17;border-radius:26px;transform:rotate(8deg)}
+.body{padding:26px;display:flex;flex-direction:column;gap:8px;flex:1;align-items:flex-start}
+.body h3{font-size:1.6rem}
+.body small{color:#ff8a4c;font-weight:600}
+.body .btn{margin-top:auto}
+details p{margin-top:8px}
+.row{display:grid;grid-template-columns:180px 1fr;gap:24px;border-left:2px solid var(--or);padding:0 0 32px 24px}
+.skills{display:grid;grid-template-columns:200px 1fr;gap:16px;padding:22px 0;border-top:1px solid #fff2}
+.tags{display:flex;flex-wrap:wrap;gap:10px}
+.tags span{border:1px solid #fff3;border-radius:99px;padding:5px 15px;font-size:14px}
+.contact{margin-top:110px;border-radius:48px 48px 0 0;padding:80px 0;background:radial-gradient(circle at 90% 110%,#ff6a1f,#8c160f 35%,#111 72%)}
+input,textarea{width:100%;background:#0009;border:1px solid #fff3;border-radius:14px;padding:13px 16px;color:#fff;font:inherit;margin-bottom:12px}
+label{font-size:13px;font-weight:600}
+.foot{padding-top:28px;padding-bottom:28px;font-size:14px}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s,transform .8s}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:800px){.two,.row,.skills{grid-template-columns:1fr;gap:12px}.card,.card:nth-child(n){grid-column:1/-1}.cats{grid-template-columns:1fr 1fr}.figure{right:-12%;opacity:.55}nav .links{order:3;width:100%;gap:20px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.3.1/umd/react.production.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.3.1/umd/react-dom.production.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/htm/3.1.1/htm.umd.js"></script>
+<script>
+/* EDIT YOUR CONTENT HERE */
+const me={
+ name:"[YOUR NAME]",
+ photo:"", // cut-out portrait: paste a data: URI, or a file path if you host the page yourself
+ email:"you@example.com",
+ social:[["LinkedIn","https://www.linkedin.com/"],["GitHub","https://github.com/"],["Instagram","https://www.instagram.com/"]],
+ cats:["Business Strategy","Product Thinking","Digital Experiences","Technology & Innovation"],
+ strip:["◯ Strategy","◆ Research","▣ Figma","⚛ React","▲ Analytics","✦ Product"],
+ projects:[ // title, category, description, tools, link, colour
+  ["Project Northstar","Website Development","A fast, responsive site that helps a small business explain its offer.","React, CSS, Vercel","","#d9481c"],
+  ["Project Pocket","UI/UX Design","A mobile flow redesigned to make a daily task take fewer steps.","Figma, user testing","","#7a1712"],
+  ["Project Signal","Business & Market Research","A study of customer needs and competitors to guide a launch.","Surveys, Excel","","#a8561b"],
+  ["Project Launchpad","Digital Product Development","A product idea taken from problem statement to working prototype.","Notion, Figma, JavaScript","","#c22a18"]],
+ journey:[ // period, title, details
+  ["20XX – Now","[Job title], [Company]","Your main responsibility and one measurable result."],
+  ["20XX","[Internship], [Company]","What you worked on and what you delivered."],
+  ["20XX – 20XX","[Degree], [University]","Specialisation, grade or relevant coursework."],
+  ["20XX","[Certification]","Issuing organisation."],
+  ["20XX","[Achievement]","Award, competition or milestone."]],
+ skills:[
+  ["Technical Skills","HTML, CSS, JavaScript, React"],
+  ["Business & Management","Strategy, Market research, Project planning"],
+  ["Design & Creativity","UI design, Prototyping, Storytelling"],
+  ["Analytical & Problem-Solving","Data analysis, Root-cause thinking, Experimentation"],
+  ["Tools & Software","Figma, Excel, Notion, Git"]]
+};
+const h=htm.bind(React.createElement);
+const Links=()=>h`<div class="links">${[["Work","work"],["About","about"],["Journey","journey"],["Contact","contact"]].map(([t,i])=>h`<a key=${i} href=${"#"+i}>${t}</a>`)}</div>`;
+const Silhouette=()=>me.photo?h`<img class="figure" src=${me.photo} alt=${"Portrait of "+me.name}/>`:h`<svg class="figure" viewBox="0 0 300 420" aria-hidden="true"><path fill="#1c0705" opacity=".88" d="M95 110C90 40 135 15 180 28c45 8 62 50 48 95-3 30-14 52-32 68l2 35c50 15 88 45 95 100l7 94H20c4-80 30-160 110-190l4-32c-20-14-30-32-33-55l-18-6 16-30z"/></svg>`;
+const Project=({p:[title,cat,desc,tools,url,c],i})=>h`<article class="card reveal">
+ <div class="thumb"><div class=${"art"+(i%3==1?" phone":"")} style=${{background:`radial-gradient(circle at 30% 20%,#ff9a52,${c} 55%,#240806)`}} aria-hidden="true"><div class="screen"><i/><i/><i/></div></div></div>
+ <div class="body"><small>${cat}</small><h3>${title}</h3><p>${desc}</p><p class="mute">${tools}</p>
+ ${url?h`<a class="btn" href=${url} target="_blank" rel="noopener">View Project</a>`:h`<details><summary class="btn">View Project</summary><p class="mute">Case study coming soon. Add a link to this project to replace this note.</p></details>`}</div></article>`;
+function App(){
+ React.useEffect(()=>{const o=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&(e.target.classList.add("in"),o.unobserve(e.target))),{threshold:.08});document.querySelectorAll(".reveal").forEach(e=>o.observe(e));return()=>o.disconnect()},[]);
+ const send=e=>{e.preventDefault();const f=new FormData(e.target);location.href=`mailto:${me.email}?subject=${encodeURIComponent("Hello from "+f.get("name"))}&body=${encodeURIComponent(f.get("message")+"\n\nReply to: "+f.get("email"))}`};
+ return h`<div>
+ <header class="hero"><${Silhouette}/>
+  <nav class="wrap" style=${{width:"100%"}}><a href="#root"><b>${me.name}</b></a><${Links}/><a class="btn solid" href="#contact">Get in touch</a></nav>
+  <div class="wrap copy" style=${{width:"100%"}}><b>HELLO, I'M</b><h1>${me.name}</h1><h3>Creative Thinker. Problem Solver.<br/>Digital Professional.</h3><p>I build meaningful digital experiences by combining creativity, technology, and business thinking.</p>
+   <div class="btns"><a class="btn solid" href="#work">Explore My Work</a><a class="btn" href="#contact">Let's Connect</a></div></div>
+  <div class="wrap cats" style=${{width:"100%"}}>${me.cats.map((c,i)=>h`<div key=${c}><b>0${i+1}</b>${c}</div>`)}</div>
+ </header>
+ <main>
+ <div class="strip"><div class="wrap"><h2>EXPLORING IDEAS. BUILDING IMPACT.</h2>${me.strip.map(s=>h`<span key=${s}>${s}</span>`)}</div></div>
+ <section id="about" class="wrap two reveal"><div><p class="accent">BEHIND THE PERSON</p><h2>Turning Ideas Into Meaningful Experiences.</h2></div>
+  <div><p class="lead">I work where business, design and technology meet, turning unclear problems into things people can use.</p>
+  <details><summary class="btn">More About Me →</summary><p class="mute">I'm curious about how products grow and why people choose them. I start by listening, frame the problem, test a small version, then improve it with evidence.</p></details></div></section>
+ <section id="work" class="wrap"><h2>SELECTED WORK</h2><p class="mute">Some projects, experiments, and ideas that represent my journey.</p><div class="projects">${me.projects.map((p,i)=>h`<${Project} key=${i} p=${p} i=${i}/>`)}</div></section>
+ <section id="journey" class="wrap reveal"><h2 style=${{marginBottom:40}}>Experience & Education</h2>${me.journey.map(([d,t,x])=>h`<div class="row" key=${t}><b class="accent">${d}</b><div><h3>${t}</h3><p class="mute">${x}</p></div></div>`)}</section>
+ <section class="wrap reveal"><h2 style=${{marginBottom:40}}>Skills & Expertise</h2>${me.skills.map(([k,v])=>h`<div class="skills" key=${k}><h3>${k}</h3><div class="tags">${v.split(", ").map(s=>h`<span key=${s}>${s}</span>`)}</div></div>`)}</section>
+ <div id="contact" class="contact"><div class="wrap two" style=${{alignItems:"start"}}>
+  <div><h2>HAVE AN IDEA? LET'S BUILD SOMETHING GREAT.</h2><p style=${{margin:"20px 0"}}>I'm always open to meaningful conversations, exciting opportunities, and collaborations.</p><p class="lead"><a href=${"mailto:"+me.email}>${me.email}</a></p><div class="btns">${me.social.map(([n,u])=>h`<a key=${n} class="btn" href=${u} target="_blank" rel="noopener">${n}</a>`)}</div></div>
+  <form onSubmit=${send}><label>Name<input name="name" required/></label><label>Email<input name="email" type="email" required/></label><label>Message<textarea name="message" rows="4" required/></label><button class="btn solid">GET IN TOUCH →</button><p class="mute">Opens your email app with the message filled in.</p></form>
+ </div></div></main>
+ <footer class="wrap foot"><b>${me.name}</b><${Links}/><div class="links">${me.social.map(([n,u])=>h`<a key=${n} href=${u} target="_blank" rel="noopener">${n}</a>`)}</div><span class="mute">© ${new Date().getFullYear()} ${me.name}. Designed & Developed by ${me.name}</span></footer>
+ </div>`;
+}
+ReactDOM.createRoot(document.getElementById("root")).render(h`<${App}/>`);
+</script>
+</body>
+</html>
